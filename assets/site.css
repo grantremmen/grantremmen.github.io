@@ -311,7 +311,7 @@ html:root,html:root body{background:#fff;color-scheme:light;margin:0;padding:0}
 #website .gr-sheet .gr-mast[data-kind="home"] .gr-brand-name{display:none}
 @container(max-width:420px){
 }
-#website .gr-space .gr-hero h1{width:fit-content}
+#website .gr-space .gr-hero h1{width:fit-content;position:relative;left:-2px}
 #website .gr-space .gr-hero .gr-post{font-size:clamp(19.5px,2.55cqw,27px);width:max-content;flex-wrap:nowrap;gap:0 .38em;letter-spacing:-.008em}
 @container(max-width:650px){
   #website .gr-space .gr-hero .gr-post{font-size:clamp(17px,4.65cqw,22px)}
